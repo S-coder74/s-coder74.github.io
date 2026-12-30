@@ -4,7 +4,7 @@
   box-sizing: border-box;
 }
   body {
-    background: linear-gradient(grey, #FFF3A1, #FFE066, black);
+    background: linear-gradient(grey, black);
     color: white;
     font-family: Arial, sans-serif;
     padding: 60px 10%;
