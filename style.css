@@ -4,14 +4,14 @@
   box-sizing: border-box;
 }
   body {
-    background: linear-gradient(grey, black, gold);
+    background: linear-gradient(grey, black, #FDE047);
     color: white;
     font-family: Arial, sans-serif;
     padding: 60px 10%;
     min-height: 100vh;
   }
 h1 {
-  color: #D4AF37;
+  color: gold;
   font-size: 48px;
   margin-bottom: 20px;
 }
