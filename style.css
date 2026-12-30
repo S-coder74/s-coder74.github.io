@@ -5,9 +5,10 @@
 }
   body {
     background-color; #101411;
-    color: #f2f2f2;
+    color: white;
     font-family: Arial, sans-serif;
     padding: 60px 10%;
+    min-height: 100vh;
   }
 h1 {
   color: #9be564;
@@ -15,7 +16,13 @@ h1 {
   margin-bottom: 20px;
 }
 h2 {
-  color: #b8c0b8;
+  color: white;
   font-size: 18px;
   line-height: 1.8;
 }
+p {
+  color: #b8c0b8;
+  font-size: 18px;
+  line-height:1.8;
+}
+  
